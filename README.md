@@ -10,14 +10,14 @@ Esta organização reúne versões refatoradas e documentadas dos projetos desen
 
 | Projeto | Descrição | Repo | Deploy |
 |---------|-----------|------|--------|
-| Coffee Dataverse | Catálogo interativo de variedades de café | [SAP012-coffeedataverse](https://github.com/elizabetefabri/SAP012-coffeedataverse) | [dataverse-coffee.vercel.app](https://dataverse-coffee.vercel.app/) |
-| Chat Dataverse | Chat com IA sobre personagens de um catálogo | [SAP012-chatdataverse](https://github.com/elizabetefabri/SAP012-chatdataverse) | [dataversechat.vercel.app](https://dataversechat.vercel.app/) |
-| Burger Dataverse | Sistema de pedidos para lanchonete | [SAP012-burgerdataverse](https://github.com/elizabetefabri/SAP012-burgerdataverse) | [burgersqueen.vercel.app](https://burgersqueen.vercel.app/login) |
-| Text Dataverse | Analisador de texto com métricas | [SAP012-textdataverse](https://github.com/elizabetefabri/SAP012-textdataverse) | [sap-012-text-analyzer.vercel.app](https://sap-012-text-analyzer.vercel.app/) |
-| Movie Dataverse | Catálogo de filmes com filtros e detalhes | [SAP012-moviedataverse](https://github.com/elizabetefabri/SAP012-moviedataverse) | [moviechallenge.vercel.app](https://moviechallenge.vercel.app/home) |
-| Best Movie Dataverse | Top filmes do IMDb em catálogo Dataverse | [SAP012-bestmoviedataverse](https://github.com/elizabetefabri/SAP012-bestmoviedataverse) | [dataverse-bestmovie.vercel.app](https://dataverse-bestmovie.vercel.app/) |
-| Trivia Dataverse | Jogo de quiz e trivia | [SAP012-triviadataverse](https://github.com/elizabetefabri/SAP012-triviadataverse) | [trivia-laboratoria-fabri.vercel.app](https://trivia-laboratoria-fabri.vercel.app/) |
-| Burger Mock Dataverse | Mock de API REST para Burger Queen | [SAP012-burgermockdataverse](https://github.com/elizabetefabri/SAP012-burgermockdataverse) | — |
+| Coffee Dataverse | Catálogo interativo de variedades de café | [SAP012-coffeedataverse](https://github.com/elizabetefabri/SAP012-coffeedataverse) | [sap012-coffeedataverse.vercel.app](https://sap012-coffeedataverse.vercel.app/) |
+| Chat Dataverse | Chat com IA sobre personagens de um catálogo | [SAP012-chatdataverse](https://github.com/elizabetefabri/SAP012-chatdataverse) | [sap012-chatdataverse.vercel.app](https://sap012-chatdataverse.vercel.app/) |
+| Burger Dataverse | Sistema de pedidos para lanchonete | [SAP012-burgerdataverse](https://github.com/elizabetefabri/SAP012-burgerdataverse) | [sap012-burgerdataverse.vercel.app](https://sap012-burgerdataverse.vercel.app/) |
+| Text Dataverse | Analisador de texto com métricas | [SAP012-textdataverse](https://github.com/elizabetefabri/SAP012-textdataverse) | [sap012-textdataverse.vercel.app](https://sap012-textdataverse.vercel.app/) |
+| Movie Dataverse | Catálogo de filmes com filtros e detalhes | [SAP012-moviedataverse](https://github.com/elizabetefabri/SAP012-moviedataverse) | [sap012-moviedataverse.vercel.app](https://sap012-moviedataverse.vercel.app/) |
+| Best Movie Dataverse | Top filmes do IMDb em catálogo Dataverse | [SAP012-bestmoviedataverse](https://github.com/elizabetefabri/SAP012-bestmoviedataverse) | [sap012-bestmoviedataverse.vercel.app](https://sap012-bestmoviedataverse.vercel.app/) |
+| Trivia Dataverse | Jogo de quiz e trivia | [SAP012-triviadataverse](https://github.com/elizabetefabri/SAP012-triviadataverse) | [sap012-triviadataverse.vercel.app](https://sap012-triviadataverse.vercel.app/) |
+| Burger Mock Dataverse | Mock de API REST para Burger Queen | [SAP012-burgermockdataverse](https://github.com/elizabetefabri/SAP012-burgermockdataverse) | [sap012-burgermockdataverse.vercel.app](https://sap012-burgermockdataverse.vercel.app/) |
 
 ## Portfólio
 
